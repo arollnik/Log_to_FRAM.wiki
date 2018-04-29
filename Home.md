@@ -10,3 +10,7 @@ Code is developed to run on an ARDUINO Nano with ATmega328p processor.
 ## Comment:
 Rather than being the utmost way to implement, this is predominantly meant to learn GITHUB usage :-)
  
+## Libraries used:
+* Libraries from the ARDUINO IDE
+* Adafruit FRAM Library
+* Sparcfun BME280 Library
